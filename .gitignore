@@ -1,0 +1,12 @@
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/.temp/
+dist/
+Charging_Infrastructure_Annual_Report_2026.zip
+Charging_Infrastructure_Annual_Report_2026-source.zip
+.env
+.env.local
+*.pptx
+*.log
+Thumbs.db
+.DS_Store
