@@ -48,25 +48,22 @@ if (import.meta.env.DEV) {
   </header>
 
   <main id="overview">
-    <div class="hero">
-      <img class="landscape" :src="withBase('/images/landscape.webp')" alt="" width="2172" height="724" fetchpriority="high" />
-      <div class="hero-content">
-        <h1>
-          Global Public Electric Vehicle
-          <span>Charging Infrastructure</span>
-          <span class="year">Annual Report (2026)</span>
-        </h1>
-        <p class="initiative">
-          This work is part of the <a :href="home" target="_blank" rel="noopener noreferrer">Global EV Data Initiative</a>.
-        </p>
-        <nav class="resources" aria-label="Reports and code">
-          <template v-for="(item, index) in resources" :key="item.name">
-            <span v-if="index" aria-hidden="true">{{ item.name === 'Code' ? '•' : '·' }}</span>
-            <a :href="item.href" target="_blank" rel="noopener noreferrer">{{ item.name }}</a>
-          </template>
-        </nav>
-      </div>
-    </div>
+    <header class="hero">
+      <h1>
+        Global Public Electric Vehicle
+        <span>Charging Infrastructure</span>
+        <span class="year">Annual Report (2026)</span>
+      </h1>
+      <p class="initiative">
+        This work is part of the <a :href="home" target="_blank" rel="noopener noreferrer">Global EV Data Initiative</a>.
+      </p>
+      <nav class="resources" aria-label="Reports and code">
+        <template v-for="(item, index) in resources" :key="item.name">
+          <span v-if="index" aria-hidden="true">{{ item.name === 'Code' ? '•' : '·' }}</span>
+          <a :href="item.href" target="_blank" rel="noopener noreferrer">{{ item.name }}</a>
+        </template>
+      </nav>
+    </header>
     <article id="content">
       <Content />
     </article>
