@@ -60,7 +60,10 @@ if (import.meta.env.DEV) {
       <nav class="resources" aria-label="Reports and code">
         <template v-for="(item, index) in resources" :key="item.name">
           <span v-if="index" aria-hidden="true">{{ item.name === 'Code' ? '•' : '·' }}</span>
-          <a :href="item.href" target="_blank" rel="noopener noreferrer">{{ item.name }}</a>
+          <div>
+            <a :href="item.href" target="_blank" rel="noopener noreferrer">{{ item.name }}</a>
+            <small v-if="item.doi" class="doi">DOI <span>{{ item.doi }}</span></small>
+          </div>
         </template>
       </nav>
     </header>

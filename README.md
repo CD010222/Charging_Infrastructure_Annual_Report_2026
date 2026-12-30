@@ -32,7 +32,7 @@ npm run docs:dev
 
 ## 更新页面
 
-- 在 [resources.js](docs/.vitepress/theme/resources.js) 中分别修改四个资源的 `href`。目前它们都使用 [Global EV Data Initiative 主页](https://globalevdata.github.io/)。请保留 `home` 作为站点标志和项目署名的地址。
+- 在 [resources.js](docs/.vitepress/theme/resources.js) 中维护三份报告的 ResearchGate 链接（`href`）和 DOI（`doi`）。`Code` 指向 [年报代码仓库](https://github.com/GlobalEVData/Global-EVCS-Annual-Report)。请保留 `home` 作为站点标志和项目署名的地址。
 - 在 [index.md](docs/index.md) 修改正文、政策建议和图注。页首和导航位于 [Layout.vue](docs/.vitepress/theme/Layout.vue)。
 - [images](docs/public/images) 中同名的 WebP 和 PNG 文件分别用于正文预览和高清查看。四张 PNG 文件按顺序对应第 6、7、8、9 页。
 

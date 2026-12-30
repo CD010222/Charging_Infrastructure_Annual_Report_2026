@@ -26,7 +26,7 @@ Higher coverage was observed along China’s southeastern coast, Europe’s “B
 
 Approximately **44%** of the population in the study regions lives within 1 km of a public charging station. This share reaches **69%** in built-up areas but only **24%** outside them. Accessibility is generally highest in Japan and South Korea, followed by Europe and China, then the U.S., Canada, Australia, and New Zealand, with ASEAN and GS lagging behind. Built-up/non-built-up gaps are particularly pronounced in China, Europe, ASEAN, and GS.
 
-<ReportFigure number="3" file="accessibility" width="4157" height="2131" alt="Regional bar charts compare the share of people living near a charging station. Overall, 69% of residents in built-up areas and 24% elsewhere live within 1 km.">Charging station accessibility by age, gender, and built-up/non-built-up residence across three distance bands: less than 1 km, 1–2 km, and more than 2 km.</ReportFigure>
+<ReportFigure number="3" file="accessibility" width="4157" height="2131" alt="Regional bar charts compare the share of people living near a charging station. Overall, 69% of residents in built-up areas and 24% elsewhere live within 1 km.">Charging station accessibility by age, gender, and built-up/non-built-up residence across three distance bands (≤1 km, 1–2 km, and >2 km).</ReportFigure>
 
 ### Limited integration potential with local solar and wind resources was observed in some regions
 

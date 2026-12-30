@@ -149,6 +149,7 @@ h1 span { display: block }
 .initiative a { font-weight: 570; text-decoration-thickness: 1px }
 .resources {
   display: flex;
+  align-items: baseline;
   justify-content: center;
   margin: 14px auto 0;
   line-height: 1.6;
@@ -157,13 +158,21 @@ h1 span { display: block }
   color: var(--blue);
 }
 .resources a { text-decoration-thickness: 1px }
-.resources span {
+.resources > span {
   color: var(--muted);
   margin: 0 .55em;
 }
-.resources a:last-child { color: var(--body) }
-.resources span:last-of-type { font-size: .85em; align-self: center }
+.resources a:only-child { color: var(--body) }
+.resources > span:last-of-type { font-size: .85em }
 .resources a:hover { text-decoration-thickness: 2px; color: var(--ink) }
+.doi {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: clamp(12px, .95vw, 14px);
+  font-weight: 400;
+}
+.doi span { user-select: all }
 
 /* Report */
 article, footer { width: var(--column); margin: auto }
@@ -331,6 +340,8 @@ html:has(#viewer[open]) { overflow: hidden }
     box-shadow: 0 12px 25px rgb(10 50 95 / 14%);
   }
   #chapters a { padding: 13px 5%; font-size: 16px }
+  .resources { display: grid; grid-template-columns: auto auto; gap: 12px 32px }
+  .resources > span { display: none }
   .header-anchor { display: none }
 }
 @media (max-width: 640px) {
@@ -340,8 +351,7 @@ html:has(#viewer[open]) { overflow: hidden }
   .actions { gap: 0 }
   h1 { font-size: clamp(25px, 6.75vw, 34px); line-height: 1.16 }
   .initiative { font-size: 15px; max-width: 285px; margin-top: 14px; text-wrap: balance }
-  .resources { font-size: 15px; display: grid; grid-template-columns: auto auto; gap: 4px 18px; margin-top: 12px }
-  .resources span { display: none }
+  .resources { font-size: 15px; margin-top: 12px }
   article { font-size: 16px; padding: 24px 0 42px; line-height: 1.72 }
   article p:first-child { font-size: 17px }
   h2 { margin: 38px 0 15px; font-size: 26px; gap: 10px }
@@ -355,6 +365,9 @@ html:has(#viewer[open]) { overflow: hidden }
   footer { font-size: 13px }
   .toolbar { gap: 0; padding: 0 5px 0 12px }
   #viewer { width: 100%; height: 100dvh; border-radius: 0 }
+}
+@media (max-width: 500px) {
+  .resources { grid-template-columns: auto; row-gap: 8px }
 }
 @media (max-width: 360px) {
   .site-title { font-size: 14px; padding: 0; margin-left: 9px; border: 0 }
